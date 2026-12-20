@@ -8,6 +8,7 @@ All amounts in INR (₹).
 |---|---|---:|
 | 2026-12-18 | Mason work | 1,900 |
 | 2026-12-19 | Mason work | 2,350 |
+| 2026-12-19 | Sand and other construction materials | 14,500 |
 | 2026-12-20 | Construction materials | 10,000 |
 
 ## Daily summary
@@ -15,7 +16,7 @@ All amounts in INR (₹).
 | Date | Daily total (₹) | Cumulative total (₹) |
 |---|---:|---:|
 | 2026-12-18 | 1,900 | 1,900 |
-| 2026-12-19 | 2,350 | 4,250 |
-| 2026-12-20 | 10,000 | 14,250 |
+| 2026-12-19 | 16,850 | 18,750 |
+| 2026-12-20 | 10,000 | 28,750 |
 
-**Total recorded expenses: ₹14,250**
+**Total recorded expenses: ₹28,750**
