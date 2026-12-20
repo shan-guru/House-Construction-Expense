@@ -7,19 +7,22 @@ All amounts in INR (₹).
 | Date | Description | Amount (₹) |
 |---|---|---:|
 | 2026-12-18 | Mason work | 1,900 |
+| 2026-12-18 | Refreshment drinks | 100 |
 | 2026-12-19 | Mason work | 2,350 |
 | 2026-12-19 | Sand and other construction materials | 14,500 |
+| 2026-12-19 | Refreshment drinks | 100 |
 | 2026-12-20 | Construction materials | 10,000 |
+| 2026-12-20 | Refreshment drinks | 100 |
 
 ## Daily summary
 
 | Date | Daily total (₹) | Cumulative total (₹) |
 |---|---:|---:|
-| 2026-12-18 | 1,900 | 1,900 |
-| 2026-12-19 | 16,850 | 18,750 |
-| 2026-12-20 | 10,000 | 28,750 |
+| 2026-12-18 | 2,000 | 2,000 |
+| 2026-12-19 | 16,950 | 18,950 |
+| 2026-12-20 | 10,100 | 29,050 |
 
-**Total recorded expenses: ₹28,750**
+**Total recorded expenses: ₹29,050**
 
 ## Receipt records
 
