@@ -14,6 +14,7 @@ All amounts in INR (₹).
 | 2026-12-20 | Construction materials | 10,000 |
 | 2026-12-20 | Refreshment drinks | 100 |
 | 2026-12-20 | Mason work | 2,450 |
+| 2026-12-20 | Plumbing repair | 100 |
 
 ## Daily summary
 
@@ -21,9 +22,9 @@ All amounts in INR (₹).
 |---|---:|---:|
 | 2026-12-18 | 2,000 | 2,000 |
 | 2026-12-19 | 16,950 | 18,950 |
-| 2026-12-20 | 12,550 | 31,500 |
+| 2026-12-20 | 12,650 | 31,600 |
 
-**Total recorded expenses: ₹31,500**
+**Total recorded expenses: ₹31,600**
 
 ## Receipt records
 
