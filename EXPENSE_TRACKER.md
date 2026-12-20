@@ -20,3 +20,11 @@ All amounts in INR (₹).
 | 2026-12-20 | 10,000 | 28,750 |
 
 **Total recorded expenses: ₹28,750**
+
+## Receipt records
+
+| Date | Supplier | Bill amount (₹) | Discount (₹) | Net paid (₹) |
+|---|---|---:|---:|---:|
+| 2026-12-20 | Priya Stores | 10,180 | 180 | 10,000 |
+
+Receipt record only: the net amount is already included in the daily expense log. Do not count it again.
