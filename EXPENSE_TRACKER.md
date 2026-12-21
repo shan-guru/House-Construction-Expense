@@ -17,6 +17,7 @@ All amounts in INR (₹).
 | 2026-12-20 | Plumbing repair | 100 |
 | 2026-12-21 | Construction materials | 1,350 |
 | 2026-12-21 | Auto transportation charges | 200 |
+| 2026-12-21 | Mason work | 1,900 |
 
 ## Daily summary
 
@@ -25,9 +26,9 @@ All amounts in INR (₹).
 | 2026-12-18 | 2,000 | 2,000 |
 | 2026-12-19 | 16,950 | 18,950 |
 | 2026-12-20 | 12,650 | 31,600 |
-| 2026-12-21 | 1,550 | 33,150 |
+| 2026-12-21 | 3,450 | 35,050 |
 
-**Total recorded expenses: ₹33,150**
+**Total recorded expenses: ₹35,050**
 
 ## Receipt records
 
