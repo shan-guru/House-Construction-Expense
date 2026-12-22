@@ -19,6 +19,7 @@ All amounts in INR (₹).
 | 2026-12-21 | Auto transportation charges | 200 |
 | 2026-12-21 | Mason work | 1,900 |
 | 2026-12-21 | Refreshment drinks | 100 |
+| 2026-12-22 | Refreshment drinks | 50 |
 
 ## Daily summary
 
@@ -28,8 +29,9 @@ All amounts in INR (₹).
 | 2026-12-19 | 16,950 | 18,950 |
 | 2026-12-20 | 12,650 | 31,600 |
 | 2026-12-21 | 3,550 | 35,150 |
+| 2026-12-22 | 50 | 35,200 |
 
-**Total recorded expenses: ₹35,150**
+**Total recorded expenses: ₹35,200**
 
 ## Receipt records
 
