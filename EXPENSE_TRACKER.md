@@ -25,7 +25,7 @@ All amounts in INR (₹).
 | 2026-12-23 | Refreshment drinks | 60 |
 | 2026-12-23 | Mason work (salary payment) | 2,000 |
 | 2026-12-24 | Mason work | 1,900 |
-| 2026-12-24 | Miscellaneous construction expenses | 500 |
+| 2026-12-24 | Miscellaneous construction materials | 500 |
 
 ## Daily summary
 
