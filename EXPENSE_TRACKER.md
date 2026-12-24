@@ -24,6 +24,8 @@ All amounts in INR (₹).
 | 2026-12-22 | Sheets and nets | 6,000 |
 | 2026-12-23 | Refreshment drinks | 60 |
 | 2026-12-23 | Mason work (salary payment) | 2,000 |
+| 2026-12-24 | Mason work | 1,900 |
+| 2026-12-24 | Miscellaneous construction expenses | 500 |
 
 ## Daily summary
 
@@ -35,8 +37,9 @@ All amounts in INR (₹).
 | 2026-12-21 | 3,550 | 35,150 |
 | 2026-12-22 | 6,850 | 42,000 |
 | 2026-12-23 | 2,060 | 44,060 |
+| 2026-12-24 | 2,400 | 46,460 |
 
-**Total recorded expenses: ₹44,060**
+**Total recorded expenses: ₹46,460**
 
 ## Receipt records
 
