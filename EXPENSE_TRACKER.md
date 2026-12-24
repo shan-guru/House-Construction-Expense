@@ -27,6 +27,8 @@ All amounts in INR (₹).
 | 2026-12-24 | Mason work | 1,900 |
 | 2026-12-24 | Miscellaneous construction materials | 500 |
 | 2026-12-24 | Cement | 2,700 |
+| 2026-12-24 | Window mesh | 3,357 |
+| 2026-12-24 | Transportation | 600 |
 
 ## Daily summary
 
@@ -38,9 +40,9 @@ All amounts in INR (₹).
 | 2026-12-21 | 3,550 | 35,150 |
 | 2026-12-22 | 6,850 | 42,000 |
 | 2026-12-23 | 2,060 | 44,060 |
-| 2026-12-24 | 5,100 | 49,160 |
+| 2026-12-24 | 9,057 | 53,117 |
 
-**Total recorded expenses: ₹49,160**
+**Total recorded expenses: ₹53,117**
 
 ## Receipt records
 
